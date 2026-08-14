@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: asfarma
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+    # Ma'lumotni deploy/restart'lardan keyin ham saqlab qolish uchun (pullik tarifda):
+    # disk:
+    #   name: asfarma-data
+    #   mountPath: /opt/render/project/src/data
+    #   sizeGB: 1
